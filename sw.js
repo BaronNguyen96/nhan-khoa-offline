@@ -1,5 +1,5 @@
 /* Nhãn khoa Lâm sàng Studio — Offline-First PWA Service Worker */
-const CACHE_NAME = 'nhan-khoa-pwa-8a47b8f3defbfd21';
+const CACHE_NAME = 'nhan-khoa-pwa-e75fdeda4f2611e8';
 const PRECACHE_URLS = [
   './',
   './index.html',
